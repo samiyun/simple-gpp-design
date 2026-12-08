@@ -1,0 +1,59 @@
+# do FinalProject.do 
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module finalproject
+# 
+# Top level modules:
+# 	finalproject
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module finalproject_vlg_sample_tst
+# -- Compiling module finalproject_vlg_check_tst
+# ** Warning: FinalProject.vt(282): (vlog-2576) [BSOB] - Bit-select into 'F_expected_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(282): (vlog-2576) [BSOB] - Bit-select into 'F_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(282): (vlog-2576) [BSOB] - Bit-select into 'F_expected_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(283): (vlog-2576) [BSOB] - Bit-select into 'F_expected_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(283): (vlog-2576) [BSOB] - Bit-select into 'last_F_exp' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(292): (vlog-2576) [BSOB] - Bit-select into 'last_F_exp' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(292): (vlog-2576) [BSOB] - Bit-select into 'F_expected_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(373): (vlog-2576) [BSOB] - Bit-select into 'L_expected_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(373): (vlog-2576) [BSOB] - Bit-select into 'L_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(373): (vlog-2576) [BSOB] - Bit-select into 'L_expected_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(374): (vlog-2576) [BSOB] - Bit-select into 'L_expected_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(374): (vlog-2576) [BSOB] - Bit-select into 'last_L_exp' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(383): (vlog-2576) [BSOB] - Bit-select into 'last_L_exp' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(383): (vlog-2576) [BSOB] - Bit-select into 'L_expected_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(477): (vlog-2576) [BSOB] - Bit-select into 'S_expected_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(477): (vlog-2576) [BSOB] - Bit-select into 'S_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(477): (vlog-2576) [BSOB] - Bit-select into 'S_expected_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(478): (vlog-2576) [BSOB] - Bit-select into 'S_expected_prev' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(478): (vlog-2576) [BSOB] - Bit-select into 'last_S_exp' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(487): (vlog-2576) [BSOB] - Bit-select into 'last_S_exp' is out of bounds.
+# 
+# ** Warning: FinalProject.vt(487): (vlog-2576) [BSOB] - Bit-select into 'S_expected_prev' is out of bounds.
+# 
+# -- Compiling module finalproject_vlg_vec_tst
+# 
+# Top level modules:
+# 	finalproject_vlg_vec_tst
+# vsim -L cycloneii_ver -L altera_ver -L altera_mf_ver -L 220model_ver -L sgate -c -t 1ps -novopt work.FinalProject_vlg_vec_tst 
+# ** Error: (vsim-3170) Could not find 'work.FinalProject_vlg_vec_tst'.
+# 
+# Error loading design

@@ -1,0 +1,45 @@
+# do PARTC.do 
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module partc
+# 
+# Top level modules:
+# 	partc
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module partc_vlg_sample_tst
+# -- Compiling module partc_vlg_check_tst
+# ** Warning: PARTC.vt(218): (vlog-2576) [BSOB] - Bit-select into 'P_expected_prev' is out of bounds.
+# 
+# ** Warning: PARTC.vt(218): (vlog-2576) [BSOB] - Bit-select into 'P_prev' is out of bounds.
+# 
+# ** Warning: PARTC.vt(218): (vlog-2576) [BSOB] - Bit-select into 'P_expected_prev' is out of bounds.
+# 
+# ** Warning: PARTC.vt(219): (vlog-2576) [BSOB] - Bit-select into 'P_expected_prev' is out of bounds.
+# 
+# ** Warning: PARTC.vt(219): (vlog-2576) [BSOB] - Bit-select into 'last_P_exp' is out of bounds.
+# 
+# ** Warning: PARTC.vt(228): (vlog-2576) [BSOB] - Bit-select into 'last_P_exp' is out of bounds.
+# 
+# ** Warning: PARTC.vt(228): (vlog-2576) [BSOB] - Bit-select into 'P_expected_prev' is out of bounds.
+# 
+# ** Warning: PARTC.vt(309): (vlog-2576) [BSOB] - Bit-select into 'S_expected_prev' is out of bounds.
+# 
+# ** Warning: PARTC.vt(309): (vlog-2576) [BSOB] - Bit-select into 'S_prev' is out of bounds.
+# 
+# ** Warning: PARTC.vt(309): (vlog-2576) [BSOB] - Bit-select into 'S_expected_prev' is out of bounds.
+# 
+# ** Warning: PARTC.vt(310): (vlog-2576) [BSOB] - Bit-select into 'S_expected_prev' is out of bounds.
+# 
+# ** Warning: PARTC.vt(310): (vlog-2576) [BSOB] - Bit-select into 'last_S_exp' is out of bounds.
+# 
+# ** Warning: PARTC.vt(319): (vlog-2576) [BSOB] - Bit-select into 'last_S_exp' is out of bounds.
+# 
+# ** Warning: PARTC.vt(319): (vlog-2576) [BSOB] - Bit-select into 'S_expected_prev' is out of bounds.
+# 
+# -- Compiling module partc_vlg_vec_tst
+# 
+# Top level modules:
+# 	partc_vlg_vec_tst
+# vsim -L cycloneii_ver -L altera_ver -L altera_mf_ver -L 220model_ver -L sgate -c -t 1ps -novopt work.PARTC_vlg_vec_tst 
+# ** Error: (vsim-3170) Could not find 'work.PARTC_vlg_vec_tst'.
+# 
+# Error loading design
